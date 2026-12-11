@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "EXSPEEDITE Freight Scale Ticket Engine — Deterministic USDA Grain, Aggregates, Bulk Liquids & Scrap Unit-Weight Rating"
+message: "If you use this open-source bulk freight scale ticket unit-weight rating engine in logistics software or research, please cite it as below."
+type: software
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Exspeedite LLC"
+  - name: "Exspeedite LLC"
+    city: "Minneapolis"
+    region: "MN"
+    country: "US"
+    website: "https://exspeedite.com"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: "MIT"
+repository-code: "https://github.com/stjmelliott/freight-scale-ticket-engine"
+url: "https://exspeedite.com/scale-ticket-vision-ocr-unit-rating"
+keywords:
+  - agriculture
+  - grain
+  - aggregates
+  - freight
+  - logistics
+  - tms
+  - exspeedite

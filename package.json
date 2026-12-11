@@ -1,0 +1,48 @@
+{
+  "name": "@exspeedite/freight-scale-ticket-engine",
+  "version": "1.0.0",
+  "description": "Zero-dependency deterministic bulk, grain, aggregate, liquid, and scrap freight scale ticket unit-weight rating engine with EXSPEEDITE Dockage Protection (default ON), non-blocking DOT >80,000 lb overweight advisory, per-load Bushel/Ton/CWT/Gallon unit switching, and penny-accurate 4-way AR/AP/Margin sync breakdown.",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "test.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node ./test.mjs"
+  },
+  "keywords": [
+    "freight",
+    "scale-ticket",
+    "trucking",
+    "tms",
+    "grain-hauling",
+    "usda-bushel",
+    "dockage-protection",
+    "aggregates",
+    "bulk-liquids",
+    "scrap-steel",
+    "dot-overweight",
+    "unit-rating",
+    "exspeedite"
+  ],
+  "author": "Exspeedite LLC <support@exspeedite.com> (https://exspeedite.com/)",
+  "license": "MIT",
+  "homepage": "https://exspeedite.com/scale-ticket-vision-ocr-unit-rating",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stjmelliott/freight-scale-ticket-engine.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stjmelliott/freight-scale-ticket-engine/issues",
+    "email": "support@exspeedite.com"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
